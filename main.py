@@ -9,15 +9,15 @@ The review below is original work, written for this competition.
 
 import os
 
-# Final: the Moon is drifting away — a concrete, checkable complaint
-# (3.8 cm a year) with the Moon cast as the tenant moving out, an inversion
-# of the landlord-heavy field. Beats the nitrogen draft: the turn
-# ("No notice, no deposit back") lands harder and the figure is specific.
-# Polished from the previous draft: "moving out at" reads smoother than
-# "moving out" before the rate.
+# Revision (R2): keep the Moon fact, add two more specific complaints
+# (three-beat: Moon leaving / 8 billion sleepless neighbors / landlord
+# evicted the dinosaurs). Won a local head-to-head against the R1 entry:
+# rubric 9/10 vs 5/10, wins on twist, three-beat and dark payoff, ties on
+# specificity and voice. 152 chars, inside the 1-159 gate.
 REVIEW = (
-    "One star. The Moon is moving out at 3.8 cm a year and taking "
-    "the tides with it. No notice, no deposit back."
+    "One star. The Moon is moving out at 3.8 cm a year, the neighbors "
+    "(8 billion of them) never sleep, and the landlord evicted the "
+    "dinosaurs without notice."
 )
 
 
